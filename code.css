@@ -1,0 +1,66 @@
+.logo {
+   font-family: 'Billabong', cursive;
+   display: inline-block;
+}
+.LOGO {
+    width: 600px;
+display: inline-block;
+}
+.story {
+    display: inline-block;
+    margin-right: 2px;
+}
+.sp {
+    width: 36px;
+    height: 36px;
+    border-radius: 19px;
+    border-width: 1px;
+    border-style: groove;
+    border-color: deeppink;
+    object-fit: cover;
+    object-position: center;
+    margin-bottom: 0;
+}
+.name {
+    margin-top: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 5px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+.pdp {
+      width: 12.5px;
+    height: 12.5px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 7px;
+    display: inline-block;
+}
+.pn {
+    font-size: 6px;
+    display: inline-block;
+    font-family: Arial, Helvetica, sans-serif;
+    vertical-align: top;
+    margin-left: 0.7px;
+    font-weight: bold;
+}
+.post {
+    width: 170px;
+}
+.pi {
+    width: 170px;
+}
+.bottom {
+    width: 170px;
+    margin-left: 0;
+}
+.sg,.date {
+    font-size: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.more,.date {
+    color: grey;
+}
+.md {
+    margin-left: 0;
+}
